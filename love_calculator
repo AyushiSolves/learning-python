@@ -23,4 +23,4 @@ def calculate_love_score(name1,name2):
     # print(love_total)    
 
     print("Your love score is:",str(true_total)+str(love_total))    
-calculate_love_score("ayushi","harshul")  
+calculate_love_score("amaira","doraemon")  
