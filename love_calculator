@@ -1,0 +1,26 @@
+def calculate_love_score(name1,name2):
+    name_together=[name1+name2]
+    true=["t","r","u","e"]
+    love=["l","o","v","e"]
+    letter_list_in_name_together=[]
+    for letter in name_together:
+        letter_list_in_name_together+=letter
+
+    true_list=[]
+    for char in letter_list_in_name_together:
+        if char in true:
+            true_list+=char
+    # print(true_list)
+    true_total=len(true_list)
+    # print(true_total)
+
+    love_list=[]
+    for char in letter_list_in_name_together:
+        if char in love:
+            love_list+=char
+    # print(love_list)        
+    love_total=len(love_list)
+    # print(love_total)    
+
+    print("Your love score is:",str(true_total)+str(love_total))    
+calculate_love_score("ayushi","harshul")  
