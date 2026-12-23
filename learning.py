@@ -171,11 +171,12 @@ import random
 
 #89 global scope
 
-enemies=1
+# enemies=1
 
-def game():
-    global enemies      #need to do this to acess above globally described enemies=1
-    enemies+=1
-    print(f"enemies are:{enemies}")
+# def game():
+#     global enemies      #need to do this to acess above globally described enemies=1
+#     enemies+=1
+#     print(f"enemies are:{enemies}")
 
-game()
+# game()
+
