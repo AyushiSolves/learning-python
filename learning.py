@@ -152,3 +152,30 @@ import random
 #     print (key)
 #     print(programming_dictionary[key])
 
+# travel_log= {
+#     "India":{
+#         "cities_visited":["kanpur","indore","bhopal"],
+#         "total_visitors":12
+#         } , 
+#     "China":{
+#         "visitor_name":["Riya","Alia"]
+#     }
+# }
+
+# print(travel_log["India"]["cities_visited"][1])
+
+
+# nested_list=["a","b",["c","d"]]
+
+# print(nested_list[2][1])
+
+#89 global scope
+
+enemies=1
+
+def game():
+    global enemies      #need to do this to acess above globally described enemies=1
+    enemies+=1
+    print(f"enemies are:{enemies}")
+
+game()
